@@ -1,7 +1,6 @@
+Files stored in [Google Drive > Adventures In > Shared Projects > Flireator > Files](https://drive.google.com/drive/folders/1fD_TGBCRJpwV6kRk7xtDVn6tTtp_y1zt)
 
 ### Logos 
-
-Files stored in [Google Drive > Adventures In > Shared Projects > Flireator > Files](https://drive.google.com/drive/folders/1fD_TGBCRJpwV6kRk7xtDVn6tTtp_y1zt)
 
 Github from [GitHub Logos and Usage](https://github.com/logos)
 
